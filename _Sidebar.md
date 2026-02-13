@@ -6,17 +6,17 @@
 - [00. Infos de base et Liens](0.-Infos-de-base-et-Liens)
 
 ## 👥 Contexte
-- [01. Client](1.-Client)
-- [02. Projet](2.-Projet)
+- [01. Client](01.-Client)
+- [02. Projet](02.-Projet)
 
 ## 📋 Gestion de projet - 🛠️ Technique
-- [03. Backlog](3.-Backlog)
-- [04. Intégration](4.-Intégration)
-- [05. Sprints](5.-Sprints)
-- [06. Technologies](6.-Technologies)
-- [07. Méthodologie](7.-Méthodologie)
-- [08. Architecture et schémas](8.-Architecture-et-schémas)
-- [09. Testing](9.-Testing)
+- [03. Backlog](03.-Backlog)
+- [04. Intégration](04.-Intégration)
+- [05. Sprints](05.-Sprints)
+- [06. Technologies](06.-Technologies)
+- [07. Méthodologie](07.-Méthodologie)
+- [08. Architecture et schémas](08.-Architecture-et-schémas)
+- [09. Testing](09.-Testing)
 - [10. Sécurité](10.-Sécurité)
 - [11. Hébergement et déploiement](11.-Hébergement-et-déploiement)
 - [12. Devops, CI CD et outils](12.-Devops,-CI-CD-et-outils)
