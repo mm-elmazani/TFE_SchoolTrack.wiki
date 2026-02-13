@@ -15,7 +15,7 @@ Le système repose sur deux piliers :
 ##  Valeur ajoutée et points forts
 * **Zéro papier :** Remplacement des listes de présence papier chronophages (gain de temps estimé à 70%)[cite: 3].
 * **Sécurité renforcée :** Alertes d'élèves manquants par checkpoints et mode d'urgence "élève perdu" (géolocalisation Bluetooth LE).
-* [cite_start]**Conformité RGPD stricte :** Aucune donnée personnelle sur les badges (UID uniquement), chiffrement de bout en bout (AES-256 et TLS 1.3), et hébergement local.
+* **Conformité RGPD stricte :** Aucune donnée personnelle sur les badges (UID uniquement), chiffrement de bout en bout (AES-256 et TLS 1.3), et hébergement local.
 * **Haute Disponibilité :** Architecture résiliente avec reverse proxy (Traefik) et instances FastAPI scalables.
 
 ---
