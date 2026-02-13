@@ -3,7 +3,7 @@
 - [HOME](home)
 
 ## 🏁 Introduction
-- [00. Infos de base et Liens](0.-Infos-de-base-et-Liens)
+- [00. Infos de base et Liens](00.-Infos-de-base-et-Liens)
 
 ## 👥 Contexte
 - [01. Client](01.-Client)
