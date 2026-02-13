@@ -22,7 +22,7 @@
 - [12. Devops, CI CD et outils](12.-Devops,-CI-CD-et-outils)
 
 ## ⚖️ Réglementation
-- [13. GDPR](13.-GDPR)
+- [13. RGPD](13.-RGPD)
 
 ## 📦 Ressources
 - [14. A mettre en avant](14.-A-mettre-en-avant)
