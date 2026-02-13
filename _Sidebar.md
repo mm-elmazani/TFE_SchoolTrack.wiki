@@ -28,6 +28,6 @@
 - [14. A mettre en avant](14.-A-mettre-en-avant)
 - [15. Manuel d'installation](15.-Manuel-d'installation)
 - [16. Ressources](16.-Ressources)
-- [17. Résumés personnels](17.-Résumés-personnels)
-- [18. US personnelles + vidéos](18.-US-personnelles-+-vidéos)
+- [17. Résumé personnel](17.-Résumé-personnel)
+- [18. User Story + vidéos](18.-User-Story-+-vidéos)
 - [19. Vidéo et screenshots du projet](19.-Vidéo-et-screenshots-du-projet)
