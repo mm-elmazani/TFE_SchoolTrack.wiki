@@ -1,7 +1,3 @@
-#  Bienvenue sur le Wiki de SchoolTrack
-
-Bienvenue sur la documentation officielle du projet **SchoolTrack**, développé dans le cadre d'un Travail de Fin d'Études (TFE) en Bachelier en Technologies de l'Informatique à l'EPHEC (Louvain-la-Neuve).
-
 ##  Qu'est-ce que SchoolTrack ?
 
 **SchoolTrack** est un système de gestion automatisée et connectée des présences scolaires, spécialement conçu pour les voyages et activités extra-muros. 
